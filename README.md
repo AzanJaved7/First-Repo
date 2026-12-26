@@ -1,3 +1,3 @@
 # First-Repo
 this is my first repo
-Author - Azan Javed
+Author - (Azan Javed)
